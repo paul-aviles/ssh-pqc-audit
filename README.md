@@ -77,8 +77,9 @@ Open the HTML report in a browser:
 ```bash
 xdg-open ./audit-results/ssh-pqc-fleet-v0104.html
 ```
+## SSH PQC Fleet Audit
+[**View SSH PQC Fleet Audit — Version 10.4**](https://paul-aviles.github.io/ssh-pqc-audit/ssh-pqc-fleet-v0104.html)
 
-[View SSH PQC Fleet Report](./ssh-pqc-fleet-v0104.html)
 
 ## Documentation
 
