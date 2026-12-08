@@ -78,6 +78,8 @@ Open the HTML report in a browser:
 xdg-open ./audit-results/ssh-pqc-fleet-v0104.html
 ```
 
+[View SSH PQC Fleet Report](./ssh-pqc-fleet-v0104.html)
+
 ## Documentation
 
 - [Usage and CLI reference](docs/USAGE.md)
